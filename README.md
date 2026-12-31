@@ -18,7 +18,8 @@ The full checklist is in [docs/roadmap.md](docs/roadmap.md).
 |------|------------|
 | `docs/roadmap.md` | Topics in order, with a small build for each phase |
 | `PROJECT_INSTRUCTIONS.md` | Tutor instructions shared by Claude chat and Claude Code |
-| `CLAUDE.md` | Claude Code setup |
+| `CLAUDE.md` | Claude Code setup and repo conventions |
+| `AGENTS.md` | Codex setup, which points to the two files above |
 
 Code and notes go in one folder per phase, such as `01-neural-network-basics/`, added as each phase starts.
 
@@ -28,3 +29,7 @@ Code and notes go in one folder per phase, such as `01-neural-network-basics/`, 
 - **Claude chat** (a claude.ai Project): paste `PROJECT_INSTRUCTIONS.md` into the Project's instructions and add this repo as knowledge through GitHub. Re-sync it after pushing changes.
 
 This repo is the source of truth for both.
+
+## Using it with Codex
+
+Run `codex` from the repo root. `AGENTS.md` loads automatically and sends Codex to the same rules Claude uses.
